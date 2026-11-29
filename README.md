@@ -1,6 +1,6 @@
 # Shashank Prasad — Engineering Portfolio
 
-Mechanical engineering student at **BITS Pilani, K.K. Birla Goa Campus** (B.E. Hons., 2022–2026).
+Mechanical and product design engineer · B.E. (Hons.) Mechanical Engineering, **BITS Pilani, K.K. Birla Goa Campus** (2022–2026).
 I work across **product design** (CAD, FEA, design for manufacturing), **automation and simulation**, and **data-driven analysis**.
 
 **Contact:** shashank1application@gmail.com · [LinkedIn](https://www.linkedin.com/in/shashank-prasad-563955254/)
@@ -11,8 +11,8 @@ I work across **product design** (CAD, FEA, design for manufacturing), **automat
 
 | # | Project | What it shows | Tools |
 |---|---------|---------------|-------|
-| 01 | [EV connector casing design](01-ev-connector-design/) | Casing and latch design, FEA to USCAR-2, tolerance analysis, supplier sourcing | SolidWorks, FEA, Python |
-| 02 | [Digital twin of a laser-engraving assembly cell](02-digital-twin-assembly-cell/) | Operating sequence, field measurement, model calibration against PLC data | MATLAB, Simulink, Stateflow, Python, Siemens NX MCD |
+| 01 | [EV connector casing design](01-ev-connector-design/) | Casing and latch design for Narsipur Group (via Anveshak), FEA to USCAR-2, tolerance analysis, supplier sourcing | SolidWorks, FEA, Python |
+| 02 | [Digital twin of a laser-engraving assembly cell](02-digital-twin-assembly-cell/) | Physics model within 0.3% of the real 60.2 s cycle, all sensors within ±0.3 s on 39/39 recorded cycles, live digital shadow in NX MCD | MATLAB, Simulink, Stateflow, Python, Siemens NX MCD |
 | 03 | [Power bank assembly line simulation](03-power-bank-assembly-line-simulation/) | Discrete-event model of a 9-supplier, 8-station assembly line | JaamSim |
 | 04 | [Bolt sorting machine](04-bolt-sorting-machine/) | Vibratory sorter: CAD, force and motor sizing, spring design | SolidWorks |
 | 05 | [Neck exoskeleton](05-neck-exoskeleton/) | Three design iterations, spring sizing sweep, worm-gear mechanism | SolidWorks, Excel |
@@ -27,7 +27,7 @@ Projects 01 and 02 are current work under IP restrictions, so those folders hold
 
 | Role | Organisation | Dates |
 |------|--------------|-------|
-| Product Design Intern (BITS Pilani Practice School) | Narsipur Group | Jul 2026 – present |
+| Practice School II, Product Design Intern: EV connector casing for Narsipur Group, via Anveshak (WILP-incubated startup); digital twin and HV safety enclosure at the SMCC lab | BITS Pilani WILP, SMCC Bengaluru | Jul 2026 – present |
 | Business Development Intern | Vindhyavashani Services | Nov 2025 – Jun 2026 |
 | Mechanical Design Intern | Stingray Robotix | Aug 2024 – Nov 2024 |
 | Practice School I Intern (remote) | Deccan Mechanical and Chemical Industries (DEMECH), Pune | May 2024 – Jul 2024 |
@@ -37,11 +37,13 @@ More detail: [experience.md](experience.md)
 
 ## Skills
 
-- **CAD:** SolidWorks (parts, assemblies, drawings, motion studies), Fusion 360, AutoCAD, Siemens NX MCD (learning)
-- **Analysis:** Ansys Workbench, COMSOL Multiphysics, FEA (CalculiX), hand calculations, tolerance stack-up, spring and gear design
-- **Simulation and automation:** MATLAB/Simulink (basic), JaamSim, pneumatics, Siemens S7 PLC (reading logic)
-- **Manufacturing:** design for injection moulding, 3D printing, CNC laser cutting, welding, milling
-- **Tools:** MS Excel, Python (basic), Git/GitHub
+- **CAD:** SolidWorks (parametric parts, assemblies, sheet metal, drawings, motion studies), Siemens NX, NX Mechatronics Concept Designer, Fusion 360, AutoCAD
+- **Analysis:** Ansys Workbench, COMSOL Multiphysics, FEA (Gmsh, CalculiX), hand calculations, Monte Carlo tolerance analysis, spring and gear design
+- **Design:** GD&T, tolerance stack-up, DFM for injection moulding (draft, uniform walls), BOM and costing, design reviews
+- **Standards:** USCAR-2, SAE J1742, IP67, IP6K9K
+- **Simulation and automation:** MATLAB, Simulink, Stateflow, JaamSim, pneumatics, Siemens S7 PLC logic
+- **Manufacturing:** injection moulding, 3D printing, CNC laser cutting, welding, milling
+- **Tools:** Python, MS Excel, Power BI, Git/GitHub
 
 ## Viewing the files
 
