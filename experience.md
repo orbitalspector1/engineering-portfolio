@@ -1,11 +1,31 @@
 # Experience
 
-## Product Design Intern — Narsipur Group (BITS Pilani Practice School)
-Jul 2026 – present · See [EV connector casing design](01-ev-connector-design/)
+## Practice School II, Product Design Intern — BITS Pilani WILP, SMCC Bengaluru
+Jul 2026 – present
+
+**EV connector casing** for Narsipur Group, via Anveshak (WILP-incubated startup). See [EV connector casing design](01-ev-connector-design/)
+- Owned the moulded casing of an 80 A, below-60 V EV connector as sole designer, from requirements to 9 supplier-ready drawing sheets.
+- Designed the parametric SolidWorks casing (latch, CPA, TPA, seals) and re-fitted it to each new pin set.
+- Reviewed the requirements against SAE J1742, USCAR-2 and IP67; three were revised with the client.
+- Validated the latch and lance by FEA (Gmsh, CalculiX): 116 N worst case against 100 N required.
+- Sent DFM packages to vendors and prepared moulder cost enquiries under NDA.
+
+**Digital twin of a laser-engraving assembly cell** at the SMCC lab. See [digital twin](02-digital-twin-assembly-cell/)
+- Derived the PLC sequence and measured the real cell over about ten lab sessions.
+- Built a MATLAB/Simulink physics model of 11 pneumatic actuators, within 0.3% of the real 60.2 s cycle.
+- Validated it segment by segment: every segment within ±0.3 s on 39/39 recorded cycles.
+- Set up the Siemens NX MCD twin (373 parameters, 27 PLC signals via NX Open); on the team's live link it followed the real cell as a digital shadow.
+
+**HV safety enclosure** for 600 V power-device testing (team project)
+- Prepared the Tier 1 BOM and costing (estimated ₹54,000 per box against a ₹90,000 budget).
+- Ran a design review and built the SolidWorks sheet-metal model, flat patterns and GA drawing.
+- Wrote the build checklist and commissioning procedure, and gathered vendor quotes.
 
 ## Business Development Intern — Vindhyavashani Services, Thane
 Nov 2025 – Jun 2026
-- Built Python time-series forecasting models and interactive dashboards to support supply chain decisions.
+- Worked with the sales team to streamline supply-chain work and close sales deals.
+- Built Python time-series forecasting models, interactive dashboards and automated inquiry generation.
+- Modelled 200 kW load-bank enclosures in SolidWorks.
 - Contacted prospective companies and secured marketing partnerships.
 
 ## Mechanical Design Intern — Stingray Robotix (remote, part-time)
