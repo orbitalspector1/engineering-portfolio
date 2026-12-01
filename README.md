@@ -12,7 +12,7 @@ I work across **product design** (CAD, FEA, design for manufacturing), **automat
 | # | Project | What it shows | Tools |
 |---|---------|---------------|-------|
 | 01 | [EV connector casing design](01-ev-connector-design/) | Casing and latch design for Narsipur Group (via Anveshak), FEA to USCAR-2, tolerance analysis, supplier sourcing | SolidWorks, FEA, Python |
-| 02 | [Digital twin of a laser-engraving assembly cell](02-digital-twin-assembly-cell/) | Physics model within 0.3% of the real 60.2 s cycle, all sensors within ±0.3 s on 39/39 recorded cycles, live digital shadow in NX MCD | MATLAB, Simulink, Stateflow, Python, Siemens NX MCD |
+| 02 | [Digital twin of a laser-engraving assembly cell](02-digital-twin-assembly-cell/) | Physics model within 0.3% of the real 60.2 s cycle, every segment within ±0.3 s on 39/39 recorded cycles, live digital shadow in NX MCD | MATLAB, Simulink, Stateflow, Python, Siemens NX MCD |
 | 03 | [Power bank assembly line simulation](03-power-bank-assembly-line-simulation/) | Discrete-event model of a 9-supplier, 8-station assembly line | JaamSim |
 | 04 | [Bolt sorting machine](04-bolt-sorting-machine/) | Vibratory sorter: CAD, force and motor sizing, spring design | SolidWorks |
 | 05 | [Neck exoskeleton](05-neck-exoskeleton/) | Three design iterations, spring sizing sweep, worm-gear mechanism | SolidWorks, Excel |
