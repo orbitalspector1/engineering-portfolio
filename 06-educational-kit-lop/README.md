@@ -18,6 +18,7 @@
 ## Files
 
 - `docs/lop-report.pdf` — project report with photos of the finished kit
+- `docs/recommendation-letter-dr-varinder-singh.pdf` — recommendation letter from the project supervisor, Dr. Varinder Singh (Oct 2024)
 - `laser-cutting/`, `engine-model/`, `four-bar-linkage/` — design files
 
 **Tools:** AutoCAD, SolidWorks, LaserCAD, 3D printing · **Skills:** design for manufacture, rapid prototyping, mechanism design
