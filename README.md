@@ -40,7 +40,7 @@ More detail: [experience.md](experience.md)
 
 ## Skills
 
-- **CAD:** SolidWorks (parametric parts, assemblies, sheet metal, drawings, motion studies), Siemens NX, NX Mechatronics Concept Designer, Fusion 360, AutoCAD
+- **CAD:** SolidWorks (parametric parts, assemblies, sheet metal, drawings, motion studies), Siemens NX, NX Mechatronics Concept Designer, Fusion 360, AutoCAD, FreeCAD
 - **Analysis:** Ansys Workbench, COMSOL Multiphysics, FEA (Gmsh, CalculiX), OpenFOAM, hand calculations, Monte Carlo tolerance analysis, spring and gear design
 - **Design:** GD&T, tolerance stack-up, DFM for injection moulding (draft, uniform walls), BOM and costing, design reviews
 - **Standards:** USCAR-2, SAE J1742, IP67, IP6K9K
