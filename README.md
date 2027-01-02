@@ -54,10 +54,6 @@ More detail: [experience.md](experience.md)
 - `.stl` files preview directly on GitHub.
 - `.step` files open in most CAD tools, or free viewers such as FreeCAD.
 
-## More files
-
-Older portfolio files are in this [Google Drive folder](https://drive.google.com/drive/folders/11vcsndqHhj13xdP_MAmVqKPEJdS2MyHs?usp=drive_link).
-
 ---
 
 © Shashank Prasad. Shared for portfolio review; please ask before reusing designs.
